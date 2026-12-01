@@ -23,9 +23,7 @@ main > section {
   padding: 8px 24px 32px;
 }
 
-.site-header {
-  background-color: #1F3864;
-}
+
 
 .logo {
   font-family: Cambria, Georgia, serif;
@@ -39,10 +37,6 @@ main > section {
   color: #CADCFC;
   font-weight: bold;
   text-decoration: none;
-}
-
-.card {
-  background-color: #FFFFFF;
 }
 
 .card h3 {
@@ -80,10 +74,7 @@ main > section {
   padding: 8px;
 }
 
-.schedule-box {
-  background-color: #FFFFFF;
-  border: 3px solid #1F3864;
-}
+
 
 .site-footer {
   background-color: #1E2761;
@@ -99,21 +90,61 @@ main > section {
 
 /* R1: Reset and page edges */
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
 
 /* R2: Project cards (box model) */
-
+.card {
+  background-color: #FFFFFF;
+  width: 280px;
+  padding: 20px;
+  border: 3px solid #1F3864;
+}
 
 /* R3: Scrolling schedule (overflow) */
-
+.schedule-box {
+  background-color: #FFFFFF;
+  border: 3px solid #1F3864;
+  height: 200px;
+  overflow:auto;
+  padding: 0px 20px;
+}
 
 /* R4: Floated poster (float) */
+.poster {
+  float: right;
+  margin-left: 24px;
+  margin-bottom: 16px;
+}
 
-
+.about {
+  display: flow-root;
+}
 /* R5: Winner badge (position) */
+.card {
+  position: relative;
+}
 
-
+.badge {
+  position:absolute;
+  top: -12px;
+  right: -12px;
+}
 /* R6: Sticky header (position) */
-
+.site-header {
+  background-color: #1F3864;
+  position: sticky;
+  top: 0px;
+  z-index: 10;
+}
 
 /* ==========================================================
    PART 2: FLEXBOX
