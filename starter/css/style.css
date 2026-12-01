@@ -57,10 +57,7 @@ main > section {
   border: 2px solid #FFFFFF;
 }
 
-.tile {
-  background-color: #FFFFFF;
-  border: 2px solid #1F3864;
-}
+
 
 .tile img {
   display: block;
@@ -176,8 +173,17 @@ body {
    ========================================================== */
 
 /* G1: Gallery grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
 
-
+.tile {
+  background-color: #FFFFFF;
+  border: 2px solid #1F3864;
+  margin: 0px;
+}
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
    ========================================================== */
